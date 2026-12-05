@@ -15,7 +15,7 @@ cover: https://blog.dat-ecosystem.org/content/images/2026/12/quibble-banner.jpg
 title: "Quibble: Discord-Style Chat Without the Server"
 ---
 
-Over the summer, our collective kept running into the same gap. We wanted a chat app that felt like Discord - persistent rooms, easy file drops, voice and video, screen sharing - but without a company sitting in the middle of every conversation. Nothing we tried gave us both. So we started building one.
+Over the summer, our student club kept running into the same gap. We wanted a chat app that felt like Discord - persistent rooms, easy file drops, voice and video, screen sharing - but without a company sitting in the middle of every conversation. Nothing we tried gave us both. So we started building one.
 
 The result is **Quibble**, a free-software, peer-to-peer messenger built by students at Georgia Tech and contributors from around the world. Quibble is a project of the [Georgia Tech LibreTech Collective](https://ltc.cc.gatech.edu), an Apereo Student Member organization. It combines text chat, file and media sharing, voice and video calls, and screen sharing in one app - all end-to-end encrypted, with no central servers, no accounts, and no middleman. Rooms live with the people in them, not on someone else's infrastructure.
 
