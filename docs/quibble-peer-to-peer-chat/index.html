@@ -57,7 +57,7 @@
       </figure>
 
       <section class="post-full-content"><p>Over the summer, our collective kept running into the same gap. We wanted a chat app that felt like Discord - persistent rooms, easy file drops, voice and video, screen sharing - but without a company sitting in the middle of every conversation. Nothing we tried gave us both. So we started building one.</p>
-<p>The result is <strong>Quibble</strong>, a free-software, peer-to-peer messenger built by students at Georgia Tech and contributors from around the world. Quibble is a project of the Georgia Tech LibreTech Collective, an Apereo Student Member organization. It combines text chat, file and media sharing, voice and video calls, and screen sharing in one app - all end-to-end encrypted, with no central servers, no accounts, and no middleman. Rooms live with the people in them, not on someone else's infrastructure.</p>
+<p>The result is <strong>Quibble</strong>, a free-software, peer-to-peer messenger built by students at Georgia Tech and contributors from around the world. Quibble is a project of the <a href="https://ltc.cc.gatech.edu">Georgia Tech LibreTech Collective</a>, an Apereo Student Member organization. It combines text chat, file and media sharing, voice and video calls, and screen sharing in one app - all end-to-end encrypted, with no central servers, no accounts, and no middleman. Rooms live with the people in them, not on someone else's infrastructure.</p>
 <p>Quibble is in active pre-alpha and ready for testers. This post is a tour of what it does, how it works, where we need help, and how we got here.</p>
 <h2 id="what-quibble-is" tabindex="-1">What Quibble is <a class="direct-link" href="#what-quibble-is">#</a></h2>
 <p>If you have used Discord, Slack, or IRC, the shape will feel familiar. You create a room, share an invite, and talk. The difference is what happens underneath.</p>
@@ -75,7 +75,7 @@
 <p><strong>Rooms are multi-writer logs.</strong> Each room is an <a href="https://github.com/holepunchto/autobase">Autobase</a> backed by <a href="https://github.com/holepunchto/corestore">Corestore</a> and <a href="https://github.com/holepunchto/hypercore">Hypercore</a>. Every participant can write, and the room's history is replicated across peers. Because the log is replicated rather than fetched from a server, someone who joins a room today still receives the messages sent before they arrived.</p>
 <p><strong>Peers find each other through a DHT.</strong> <a href="https://github.com/holepunchto/hyperswarm">Hyperswarm</a> handles discovery and connection, built on <a href="https://github.com/holepunchto/hyperdht">HyperDHT</a> and Noise-encrypted links. There is no rendezvous server holding the room list.</p>
 <p><strong>One connection carries everything.</strong> Chat, file replication, and WebRTC call signaling share a single <a href="https://github.com/holepunchto/protomux">Protomux</a> pipe. Call media itself flows directly between peers, so a call does not pass through anyone else's machine.</p>
-<p><strong>Files are their own Hypercores.</strong> Uploads are split into blocks stored in separate Hypercores. That keeps large files resumable and independent of the chat log, and it means sharing a file does not bloat the room history.</p>
+<p><strong>Files are their own Hypercores.</strong> Uploads are split into 64 KiB blocks stored in separate Hypercores. That keeps large files resumable and independent of the chat log, and it means sharing a file does not bloat the room history.</p>
 <p>Quibble runs as a local Node.js process with a browser UI, or as a Rust/Tauri desktop app. It can also ship as a precompiled Hyperdrive package that the <a href="https://pears.com/">Pear</a> runtime installs from a <code>dat://</code> address. Room invites use <code>pear://quibble/...</code> links. Whatever the packaging, the server is always local. Nothing about your room depends on infrastructure we operate.</p>
 <h2 id="where-things-stand" tabindex="-1">Where things stand <a class="direct-link" href="#where-things-stand">#</a></h2>
 <p>Quibble is pre-alpha, and we are inviting testers now. Interest has come from well beyond Atlanta, including testers and contributors in the UK, which has been a pleasant surprise for a project that started as a student club.</p>
@@ -110,7 +110,7 @@
 <li>Bring a room to your own community and see how it feels</li>
 </ul>
 <p>Quibble is our attempt to make chat that belongs to the people having the conversation. We would love your help making it good.</p>
-<p><em>- Alex Jenkins, President and founder, Georgia Tech LibreTech Collective</em></p>
+<p><em>– <a href="https://alexj.io">Alex Jenkins, President and founder</a>, Georgia Tech LibreTech Collective</em></p>
 </section>
     </article>
   </div>
