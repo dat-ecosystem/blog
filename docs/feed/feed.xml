@@ -55,6 +55,7 @@
 &lt;p&gt;The public tracker is &lt;a href=&quot;https://codeberg.org/LTC-GT/Quibble/issues/12&quot;&gt;Codeberg issue #12&lt;/a&gt;. If any of the above sounds like your kind of problem, that is the place to start.&lt;/p&gt;
 &lt;h2 id=&quot;a-community-project%2C-not-just-a-codebase&quot; tabindex=&quot;-1&quot;&gt;A community project, not just a codebase &lt;a class=&quot;direct-link&quot; href=&quot;https://blog.dat-ecosystem.org/quibble-peer-to-peer-chat/#a-community-project%2C-not-just-a-codebase&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;People have asked where the idea came from. It came from not being able to find anything that felt like Discord but was also peer-to-peer and end-to-end encrypted. Once we realized we would have to build it, the next question was what to build it on, and that is where the Dat community came in.&lt;/p&gt;
+&lt;p&gt;Quibble is now a project in the Dat ecosystem. It has its own channel in the Dat Ecosystem Discord and will be listed alongside the other projects on dat-ecosystem.org.&lt;/p&gt;
 &lt;p&gt;We met regularly over the summer. As the semester picked up, things slowed down for everyone, and the plan is to get back to monthly development meetings in January. We would rather have more voices in them, and we will share details as January gets closer.&lt;/p&gt;
 &lt;p&gt;The most valuable part of working with the Dat folks has been the ability to share what we are working on and pick their brains. Serapath, for example, has given us a great deal of advice on the architecture, and our development team at Georgia Tech has done the work of putting that advice into practice. That relationship is the difference between a prototype that stalls and one that ships: the primitives are powerful, but having the people who built them answer questions saves months.&lt;/p&gt;
 &lt;p&gt;I also had the chance to introduce Quibble and the club on the Cyber Show&#39;s &lt;a href=&quot;https://cybershow.uk/content/episodes/freedom5/softwarefreedom5.html&quot;&gt;Software Freedom 5&lt;/a&gt; episode. It is a good overview of the project in conversation form, and it covers the free-software case for peer-to-peer chat.&lt;/p&gt;
@@ -72,6 +73,83 @@
 &lt;/ul&gt;
 &lt;p&gt;Quibble is our attempt to make chat that belongs to the people having the conversation. We would love your help making it good.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;– &lt;a href=&quot;https://alexj.io/&quot;&gt;Alex Jenkins, President and founder&lt;/a&gt;, Georgia Tech LibreTech Collective&lt;/em&gt;&lt;/p&gt;
+&lt;style&gt;
+.image-left {
+  float:left;
+}
+.image {
+  width:30%;
+  margin-right:10px;
+}
+.image img {
+    display:block;
+    width:100%;
+}
+
+.post-full-image {
+  background-size: 75%;
+  background-repeat: no-repeat;
+}
+
+@media only screen and (min-width: 1024px) {
+  .post-full-image {
+    background-size: 50%;
+  }
+}
+&lt;/style&gt;
+&lt;hr /&gt;
+&lt;h2 id=&quot;quibble-links&quot; tabindex=&quot;-1&quot;&gt;Quibble Links &lt;a class=&quot;direct-link&quot; href=&quot;https://blog.dat-ecosystem.org/quibble-peer-to-peer-chat/#quibble-links&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;div style=&quot;display: flex;&quot;&gt;
+  &lt;div class=&quot;image image-left&quot;&gt;
+    &lt;img src=&quot;https://blog.dat-ecosystem.org/content/images/2026/12/quibble-robot.svg&quot; alt=&quot;Dat ecosystem robot holding the Quibble logo&quot; style=&quot;width: 100%;&quot; /&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;grid&quot; style=&quot;flex-grow: 1;&quot;&gt;
+    &lt;div class=&quot;name&quot;&gt;Website&lt;/div&gt;
+    &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://quibble.chat/&quot;&gt;https://quibble.chat&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;name&quot;&gt;Codeberg&lt;/div&gt;
+    &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://codeberg.org/LTC-GT/Quibble&quot;&gt;https://codeberg.org/LTC-GT/Quibble&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;name&quot;&gt;Discord&lt;/div&gt;
+    &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://discord.gg/jukapbdep5&quot;&gt;Dat Ecosystem Discord, #quibble&lt;/a&gt;&lt;/div&gt;
+    &lt;div class=&quot;name&quot;&gt;Help wanted&lt;/div&gt;
+    &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://codeberg.org/LTC-GT/Quibble/issues/12&quot;&gt;https://codeberg.org/LTC-GT/Quibble/issues/12&lt;/a&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;hr /&gt;
+&lt;div class=&quot;about-ecosystem&quot;&gt;
+&lt;h3 id=&quot;dat-ecosystem&quot; tabindex=&quot;-1&quot;&gt;Dat Ecosystem &lt;a class=&quot;direct-link&quot; href=&quot;https://blog.dat-ecosystem.org/quibble-peer-to-peer-chat/#dat-ecosystem&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Quibble is a project in the Dat ecosystem. Donate to support volunteers and our independent work at &lt;a href=&quot;https://apereo.civicrm.org/civicrm/contribute/transact?id=6&quot;&gt;Apereo CivicRM&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;To follow us and learn more, check out:&lt;/p&gt;
+&lt;div class=&quot;grid&quot;&gt;
+  &lt;div class=&quot;name&quot;&gt;Webpage&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://dat-ecosystem.org/&quot;&gt;https://dat-ecosystem.org/&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Apereo Foundation&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://www.apereo.org/programs/software/dat-ecosystem&quot;&gt;https://www.apereo.org/programs/software/dat-ecosystem&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Donations&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://apereo.civicrm.org/civicrm/contribute/transact?id=6&quot;&gt;https://apereo.civicrm.org/civicrm/contribute/transact?id=6&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Cabal p2p chat&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://blog.dat-ecosystem.org/quibble-peer-to-peer-chat/#&quot;&gt;cabal://ebdbcf8cd9c704844ca47b88fe7526a3c9f865be998486ca16ae3431e019d0cc?admin=728192b47c8077d34534b20e25693edc1e7ece1ea7054e3bf1ad86434682a4f4&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Keet p2p hangout&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://blog.dat-ecosystem.org/quibble-peer-to-peer-chat/#&quot;&gt;punch://jc38t9nr7fasay4nqfxwfaawywfd3y14krnsitj67ymoubiezqdy/ymfwqg59ihu9b7c1fbw147gpubta7g4kj8ximkdy1tu3689b15qbzafzzqxx4dqwcdxfon7fu68hefytnrxztx8uty15whjubs1f9661yry968du9rqeoyeyybycwxwt1wu1qa5f9uwph4h694sc6ubien6fs5js1dqy9ahr6io5hntwsr9mj3tx19higq55dhkqzoy9cpnp8h3w75bqg94hbmpcdoqgba&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Mastodon&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://fosstodon.org/@dat_ecosystem&quot;&gt;https://fosstodon.org/@dat_ecosystem&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Matrix&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://app.gitter.im/#/room/#datproject_discussions:gitter.im&quot;&gt;https://app.gitter.im/#/room/#datproject_discussions:gitter.im&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Reddit&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://www.reddit.com/r/dat_ecosystem/&quot;&gt;https://www.reddit.com/r/dat_ecosystem/&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Github&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://github.com/dat-ecosystem/&quot;&gt;https://github.com/dat-ecosystem/&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Twitter/X&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://twitter.com/dat_ecosystem&quot;&gt;https://twitter.com/dat_ecosystem&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Discord&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://discord.gg/jukapbdep5&quot;&gt;https://discord.gg/jukapbdep5&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Youtube&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://www.youtube.com/@DatEcosystem&quot;&gt;https://www.youtube.com/@DatEcosystem&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Bluesky&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://bsky.app/profile/dat-ecosystem.bsky.social&quot;&gt;https://bsky.app/profile/dat-ecosystem.bsky.social&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Nostr&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://blog.dat-ecosystem.org/quibble-peer-to-peer-chat/#&quot;&gt;nprofile1qqst2s4jeu6xyu9wdwdtah2gvc63wr37lcp49txljt7tz4z58x4hwvqnvh6z8&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
 </content>
 	</entry>
 	
