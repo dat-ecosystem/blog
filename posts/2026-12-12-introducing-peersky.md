@@ -83,15 +83,15 @@ Phones and computers on the same Wi-Fi find each other with [hyperdht-mdns](http
 
 <img src="/content/images/2026/10/peersky-offline.jpg" alt="The Offline page in PeerSky on a phone, listing the PeerSky devices it found on the same network" style="width: 100%;" />
 
-## Why it matters
-
-Picture a classroom where the internet costs too much, a family far from the nearest tower, a neighbourhood after a storm takes the network down, or friends who'd simply rather their conversations stayed theirs. A browser that works between the devices people already carry can help every one of them. That's the internet PeerSky wants to help save: one where your tools, your data and your connections belong to you.
-
 ## AI mesh
 
 PeerSky now has an AI mesh. Chat with local AI models that run on your own devices, and join your phones and computers into one mesh so each of them can use the models on the others. A model too big for one computer is split across several. Your questions and answers stay on your devices, which talk to each other directly over encrypted connections, and on the same Wi-Fi it all works with no internet. Under the hood is [peer-llm](https://github.com/p2plabsxyz/peer-llm), which any app can build on.
 
 <img src="/content/images/2026/12/peersky-ai-mesh.png" alt="PeerSky's AI mesh on a computer and a phone: the devices in the mesh in Settings, and AI Chat answering on each" style="width: 100%;" />
+
+## Why it matters
+
+Picture a classroom where the internet costs too much, a family far from the nearest tower, a neighbourhood after a storm takes the network down, or friends who'd simply rather their conversations stayed theirs. A browser that works between the devices people already carry can help every one of them. That's the internet PeerSky wants to help save: one where your tools, your data and your connections belong to you.
 
 PeerSky stands on years of work from across the Dat ecosystem, from Hypercore and Hyperswarm to Bare, Holesail and Agregore. If you build on Hypercore, try your app in PeerSky and come say hi on PeerChat. Let's save the internet, one peer at a time! 👋
 
