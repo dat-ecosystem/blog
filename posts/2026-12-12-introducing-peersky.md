@@ -125,10 +125,9 @@ PeerSky stands on years of work from across the Dat ecosystem, from Hypercore an
 
 ### Dat Ecosystem
 
-**Donate to support volunteers & our independent work at Dat Ecosystem
-Apereo CivicRM: https://apereo.civicrm.org/civicrm/contribute/transact?id=6**
+PeerSky is a project in the Dat ecosystem. Donate to support volunteers and our independent work at [Apereo CivicRM](https://apereo.civicrm.org/civicrm/contribute/transact?id=6).
 
-Stay connected in this jungle of confusion that we call the internet. With so many changes happening, it's important to have outposts in various places.
+To follow us and learn more, check out:
 
 <div class="grid">
   <div class="name">Webpage</div>
@@ -149,11 +148,15 @@ Stay connected in this jungle of confusion that we call the internet. With so ma
   <div class="link"><a target="_blank" href="https://www.reddit.com/r/dat_ecosystem/">https://www.reddit.com/r/dat_ecosystem/</a></div>
   <div class="name">Github</div>
   <div class="link"><a target="_blank" href="https://github.com/dat-ecosystem/">https://github.com/dat-ecosystem/</a></div>
-  <div class="name">Twitter</div>
+  <div class="name">Twitter/X</div>
   <div class="link"><a target="_blank" href="https://twitter.com/dat_ecosystem">https://twitter.com/dat_ecosystem</a></div>
   <div class="name">Discord</div>
   <div class="link"><a target="_blank" href="https://discord.gg/jukapbdep5">https://discord.gg/jukapbdep5</a></div>
   <div class="name">Youtube</div>
   <div class="link"><a target="_blank" href="https://www.youtube.com/@DatEcosystem">https://www.youtube.com/@DatEcosystem</a></div>
+  <div class="name">Bluesky</div>
+  <div class="link"><a target="_blank" href="https://bsky.app/profile/dat-ecosystem.bsky.social">https://bsky.app/profile/dat-ecosystem.bsky.social</a></div>
+  <div class="name">Nostr</div>
+  <div class="link"><a target="_blank" href="#">nprofile1qqst2s4jeu6xyu9wdwdtah2gvc63wr37lcp49txljt7tz4z58x4hwvqnvh6z8</a></div>
 </div>
 </div>
