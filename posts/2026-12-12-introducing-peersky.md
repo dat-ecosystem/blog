@@ -6,7 +6,7 @@ tags:
   - Project
   - Ecosystem
 excerpt: |
-  Meet PeerSky, the newest project in the Dat ecosystem: a browser that turns your phone and your computer into peers. Write notes together, chat, share music and files straight from your own device, and keep going when the internet goes down. Let's save the internet, one peer at a time!
+  Meet PeerSky, the newest project in the Dat ecosystem: a browser that turns your phone and your computer into peers. Write notes together, chat, share music and files straight from your own device, run local AI across your devices, and keep going when the internet goes down. Let's save the internet, one peer at a time!
 author:
   - akhileshthite
 banner: /content/images/2026/10/peersky-banner.svg
@@ -15,7 +15,7 @@ title: "Introducing PeerSky: Let's Save the Internet, One Peer at a Time"
 ---
 <div>
 
-Greetings, fellow peers! We've added a new project to the Dat ecosystem, and this one fits in your pocket. **Let's welcome PeerSky!** It's a browser for your computer and your phone that opens the web and `hyper://` sites alike, built on Hypercore by P2P Labs. Every device running it is a peer: what you make stays on your own devices and goes straight to the people you choose, with no server in the middle.
+Greetings, fellow peers! We've added a new project to the Dat ecosystem, and this one fits in your pocket. **Let's welcome PeerSky!** It's a browser for your computer and your phone that opens the web and `hyper://` sites alike, built on Hypercore by P2P Labs. Every device running it is a peer: what you make stays on your own devices and goes straight to the people you choose, with no server in the middle. And with [peer-llm](https://github.com/p2plabsxyz/peer-llm), the open source AI SDK from P2P Labs, it runs local AI right on your devices too.
   <div class="image image-right">
     <img src="/content/images/2026/10/meet-peersky.svg" alt="PeerSky logo with dat ecosystem robot" style="width: 100%;" />
   </div>
@@ -87,7 +87,9 @@ Phones and computers on the same Wi-Fi find each other with [hyperdht-mdns](http
 
 Picture a classroom where the internet costs too much, a family far from the nearest tower, a neighbourhood after a storm takes the network down, or friends who'd simply rather their conversations stayed theirs. A browser that works between the devices people already carry can help every one of them. That's the internet PeerSky wants to help save: one where your tools, your data and your connections belong to you.
 
-And PeerSky now has an AI mesh. Chat with AI models that run on your own devices, and join your phones and computers into one mesh so each of them can use the models on the others. A model too big for one computer is split across several. Your questions and answers stay on your devices, which talk to each other directly over encrypted connections, and on the same Wi-Fi it all works with no internet. Under the hood is [peer-llm](https://github.com/p2plabsxyz/peer-llm), an open source SDK from P2P Labs that any app can build on.
+## AI mesh
+
+PeerSky now has an AI mesh. Chat with local AI models that run on your own devices, and join your phones and computers into one mesh so each of them can use the models on the others. A model too big for one computer is split across several. Your questions and answers stay on your devices, which talk to each other directly over encrypted connections, and on the same Wi-Fi it all works with no internet. Under the hood is [peer-llm](https://github.com/p2plabsxyz/peer-llm), which any app can build on.
 
 <img src="/content/images/2026/12/peersky-ai-mesh.png" alt="PeerSky's AI mesh on a computer and a phone: the devices in the mesh in Settings, and AI Chat answering on each" style="width: 100%;" />
 
