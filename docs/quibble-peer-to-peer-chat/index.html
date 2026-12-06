@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quibble: Discord-Style Chat Without the Server</title>
+    <meta name="description" content="New developments and ideas from the Dat Ecosystem.">
+    <link rel="preload" as="font" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700">
+    <link rel="icon" type="image/svg" href="/img/dat-logo.svg"/>
+    <link rel="stylesheet" href="/css/index.css">
+    <link rel="stylesheet" href="/css/prism-base16-monokai.dark.css">
+    <link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="Dat Ecosystem Blog">
+    <link rel="alternate" href="/feed/feed.json" type="application/json" title="Dat Ecosystem Blog">
+    
+
+    <!-- Open graph -->
+    <meta property="og:title" content="Quibble: Discord-Style Chat Without the Server">
+    <meta property="og:description" content="Quibble is a free-software, peer-to-peer chat app with end-to-end encryption, file sharing, calls and screen sharing. No servers, no accounts, no middleman - just the people in the room.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://blog.dat-ecosystem.org/content/images/2026/12/quibble-banner.jpg"/>
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <!-- Twitter -->
+    <meta name="twitter:title" content="Quibble: Discord-Style Chat Without the Server">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@dat_ecosystem">
+    <meta name="twitter:description" content="Quibble is a free-software, peer-to-peer chat app with end-to-end encryption, file sharing, calls and screen sharing. No servers, no accounts, no middleman - just the people in the room.">
+    <meta name="twitter:image" content="https://blog.dat-ecosystem.org/content/images/2026/12/quibble-banner.jpg">
+    <meta name="twitter:creator" content="@dat_ecosystem">
+
+  </head>
+  <body class="post-template">
+    <nav class="bb bg-white b--dat-neutral-10 dt w-100 w-100 border-box pa3 ph5-l">
+      <div class="dtc v-mid w-25 pt2">
+        <a href="/" class="link dim" title="Dat Blog Home">
+          <div class="dib v-mid link mr2 pb1"><img src="/content/images/2023/05/logo.png" class="dat-icon dib w2 h2" alt="Dat Ecosystem"></div>
+          <div class="dat-neutral b f3 f2-ns dib-l dn">Dat Ecosystem<span class="dat-neutral-60">&nbsp;Blog</span></div>
+        </a>
+      </div>
+
+      <div class="dtc v-mid w-75 tr pt2">
+        <a class="link dim dat-neutral ttu tracked f3 dib mr3 mr4-ns" href="https://dat-ecosystem.org" title="dat-ecosystem.org homepage">Home</a>
+      </div>
+    </nav>
+
+    
+<main id="site-main" class="site-main outer" role="main">
+  <div class="inner">
+    <article class="post-full post ">
+      <header class="post-full-header">
+        <section class="post-full-meta">
+          <time class="post-full-meta-date" datetime="2026-12-04">4 December 2026</time><span class="date-divider">/</span> <a href="/tags/ecosystem/" class="post-tag">Ecosystem</a><span class="date-divider">/</span> <a href="/tags/peer-to-peer/" class="post-tag">Peer-to-Peer</a><span class="date-divider">/</span> <a href="/tags/announcement/" class="post-tag">Announcement</a><span class="date-divider">/</span> <a href="/tags/community/" class="post-tag">Community</a><span class="date-divider">/</span> <a href="/tags/quibble/" class="post-tag">Quibble</a>
+        </section>
+        <h1 class="f1 mv2 lh-title post-full-title">Quibble: Discord-Style Chat Without the Server</h1>
+      </header>
+      <figure class="post-full-image" style="background-image: url(/content/images/2026/12/quibble-logo.svg)">
+      </figure>
+
+      <section class="post-full-content"><p>Over the summer, our student club kept running into the same gap. We wanted a chat app that felt like Discord - persistent rooms, easy file drops, voice and video, screen sharing - but without a company sitting in the middle of every conversation. Nothing we tried gave us both. So we started building one.</p>
+<p>The result is <strong>Quibble</strong>, a free-software, peer-to-peer messenger built by students at Georgia Tech and contributors from around the world. Quibble is a project of the <a href="https://ltc.cc.gatech.edu">Georgia Tech LibreTech Collective</a>, an Apereo Student Member organization. It combines text chat, file and media sharing, voice and video calls, and screen sharing in one app - all end-to-end encrypted, with no central servers, no accounts, and no middleman. Rooms live with the people in them, not on someone else's infrastructure.</p>
+<p>Quibble is in active pre-alpha and ready for testers. This post is a tour of what it does, how it works, where we need help, and how we got here.</p>
+<h2 id="what-quibble-is" tabindex="-1">What Quibble is <a class="direct-link" href="#what-quibble-is">#</a></h2>
+<p>If you have used Discord, Slack, or IRC, the shape will feel familiar. You create a room, share an invite, and talk. The difference is what happens underneath.</p>
+<ul>
+<li><strong>Text chat</strong> that stays readable to people who join later, because the full room history replicates to them.</li>
+<li><strong>File and media sharing</strong> with no upload limit imposed by a service. Files are split into blocks and replicated directly between peers.</li>
+<li><strong>Voice and video calls</strong> with media flowing straight between participants.</li>
+<li><strong>Screen sharing</strong>, useful for pairing sessions, demos, and study groups.</li>
+<li><strong>No accounts.</strong> Nothing to sign up for: no email address, no password, no profile stored on someone else's server.</li>
+<li><strong>No central server.</strong> The only server involved is the one running on your own machine.</li>
+</ul>
+<p>End-to-end encryption is not an optional mode or an upgrade. Peers connect over Noise-encrypted links, and room content is encrypted as it travels. There is no server that could read your messages, because there is no server.</p>
+<h2 id="how-it-works" tabindex="-1">How it works <a class="direct-link" href="#how-it-works">#</a></h2>
+<p>Quibble is built on the <a href="https://blog.dat-ecosystem.org/from-a-peer-to-peer-data-sharing-project-in-2013-to-a-decentralised-ecosystem/">Dat stack</a>, and most of the design follows from taking peer-to-peer seriously rather than treating it as a sync feature.</p>
+<p><strong>Rooms are multi-writer logs.</strong> Each room is an <a href="https://github.com/holepunchto/autobase">Autobase</a> backed by <a href="https://github.com/holepunchto/corestore">Corestore</a> and <a href="https://github.com/holepunchto/hypercore">Hypercore</a>. Every participant can write, and the room's history is replicated across peers. Because the log is replicated rather than fetched from a server, someone who joins a room today still receives the messages sent before they arrived.</p>
+<p><strong>Peers find each other through a DHT.</strong> <a href="https://github.com/holepunchto/hyperswarm">Hyperswarm</a> handles discovery and connection, built on <a href="https://github.com/holepunchto/hyperdht">HyperDHT</a> and Noise-encrypted links. There is no rendezvous server holding the room list.</p>
+<p><strong>One connection carries everything.</strong> Chat, file replication, and WebRTC call signaling share a single <a href="https://github.com/holepunchto/protomux">Protomux</a> pipe. Call media itself flows directly between peers, so a call does not pass through anyone else's machine.</p>
+<p><strong>Files are their own Hypercores.</strong> Uploads are split into 64 KiB blocks stored in separate Hypercores. That keeps large files resumable and independent of the chat log, and it means sharing a file does not bloat the room history.</p>
+<p>Quibble runs as a local Node.js process with a browser UI, or as a Rust/Tauri desktop app. It can also ship as a precompiled Hyperdrive package that the <a href="https://pears.com/">Pear</a> runtime installs from a <code>dat://</code> address. Room invites use <code>pear://quibble/...</code> links. Whatever the packaging, the server is always local. Nothing about your room depends on infrastructure we operate.</p>
+<h2 id="where-things-stand" tabindex="-1">Where things stand <a class="direct-link" href="#where-things-stand">#</a></h2>
+<p>Quibble is pre-alpha, and we are inviting testers now. Interest has come from well beyond Atlanta, including testers and contributors in the UK, which has been a pleasant surprise for a project that started as a student club.</p>
+<p>The refreshed site at <a href="https://quibble.chat">quibble.chat</a> now walks through the protocol step by step. It also has a status board that separates what is confirmed working from where we need help, so nobody has to guess whether a feature is finished.</p>
+<p>Current help-wanted areas:</p>
+<ul>
+<li>Broader IRC-style command compatibility</li>
+<li>Rust/Tauri builds for more devices</li>
+<li>Running Quibble headless in a browser</li>
+<li>Richer URL embeds</li>
+<li><code>@everyone</code> and <code>@here</code> broadcasts</li>
+<li>GNU LibreJS tagging</li>
+<li>Room-join edge cases</li>
+<li>Regression tests for calls</li>
+</ul>
+<p>The public tracker is <a href="https://codeberg.org/LTC-GT/Quibble/issues/12">Codeberg issue #12</a>. If any of the above sounds like your kind of problem, that is the place to start.</p>
+<h2 id="a-community-project%2C-not-just-a-codebase" tabindex="-1">A community project, not just a codebase <a class="direct-link" href="#a-community-project%2C-not-just-a-codebase">#</a></h2>
+<p>People have asked where the idea came from. It came from not being able to find anything that felt like Discord but was also peer-to-peer and end-to-end encrypted. Once we realized we would have to build it, the next question was what to build it on, and that is where the Dat community came in.</p>
+<p>Quibble is now a project in the Dat ecosystem. It has its own channel in the Dat Ecosystem Discord and will be listed alongside the other projects on dat-ecosystem.org.</p>
+<p>We met regularly over the summer. As the semester picked up, things slowed down for everyone, and the plan is to get back to monthly development meetings in January. We would rather have more voices in them, and we will share details as January gets closer.</p>
+<p>The most valuable part of working with the Dat folks has been the ability to share what we are working on and pick their brains. Serapath, for example, has given us a great deal of advice on the architecture, and our development team at Georgia Tech has done the work of putting that advice into practice. That relationship is the difference between a prototype that stalls and one that ships: the primitives are powerful, but having the people who built them answer questions saves months.</p>
+<p>I also had the chance to introduce Quibble and the club on the Cyber Show's <a href="https://cybershow.uk/content/episodes/freedom5/softwarefreedom5.html">Software Freedom 5</a> episode. It is a good overview of the project in conversation form, and it covers the free-software case for peer-to-peer chat.</p>
+<h2 id="license-and-contributing" tabindex="-1">License and contributing <a class="direct-link" href="#license-and-contributing">#</a></h2>
+<p>Quibble is licensed <strong>LGPL-3.0-or-later</strong>, and all contributions must be GPL-compatible.</p>
+<p>Development lives on Codeberg, not GitHub: <a href="https://codeberg.org/LTC-GT/Quibble">codeberg.org/LTC-GT/Quibble</a>. The stack is TypeScript and Node.js on the Dat primitives, with a browser UI and a Rust/Tauri shell. Local development needs Node.js 22+ and pnpm. Start with <code>CONTRIBUTING.md</code> and <code>INSTALL.md</code>; <code>DEVELOPER.md</code> covers the architecture.</p>
+<p>We also have an <a href="https://codeberg.org/LTC-GT/Quibble/src/branch/main/AI_POLICY.md">AI/LLM contribution policy</a> that contributors are expected to read and agree to before working on Quibble. LLMs may be used as tools, but everything submitted must be human-reviewed and understood. Bot-authored pull requests and issues are closed, and commits must not be co-signed by or attributed to an LLM. A human must be accountable for every line of code in Quibble.</p>
+<h2 id="get-involved" tabindex="-1">Get involved <a class="direct-link" href="#get-involved">#</a></h2>
+<ul>
+<li>Try it and tell us what breaks: <a href="https://quibble.chat">quibble.chat</a></li>
+<li>Pick something from the <a href="https://codeberg.org/LTC-GT/Quibble/issues/12">help-wanted list</a></li>
+<li>Read the <a href="https://codeberg.org/LTC-GT/Quibble/src/branch/main/AI_POLICY.md">AI policy</a> before you start</li>
+<li>Come to a development meeting when we restart them in January</li>
+<li>Bring a room to your own community and see how it feels</li>
+</ul>
+<p>Quibble is our attempt to make chat that belongs to the people having the conversation. We would love your help making it good.</p>
+<p><em>– <a href="https://alexj.io">Alex Jenkins, President and founder</a>, Georgia Tech LibreTech Collective</em></p>
+<style>
+.image-left {
+  float:left;
+}
+.image {
+  width:30%;
+  margin-right:10px;
+}
+.image img {
+    display:block;
+    width:100%;
+}
+
+.post-full-image {
+  background-size: 75%;
+  background-repeat: no-repeat;
+}
+
+@media only screen and (min-width: 1024px) {
+  .post-full-image {
+    background-size: 50%;
+  }
+}
+</style>
+<hr>
+<h2 id="quibble-links" tabindex="-1">Quibble Links <a class="direct-link" href="#quibble-links">#</a></h2>
+<div style="display: flex;">
+  <div class="image image-left">
+    <img src="/content/images/2026/12/quibble-robot.svg" alt="Dat ecosystem robot holding the Quibble logo" style="width: 100%;" />
+  </div>
+  <div class="grid" style="flex-grow: 1;">
+    <div class="name">Website</div>
+    <div class="link"><a target="_blank" href="https://quibble.chat">https://quibble.chat</a></div>
+    <div class="name">Codeberg</div>
+    <div class="link"><a target="_blank" href="https://codeberg.org/LTC-GT/Quibble">https://codeberg.org/LTC-GT/Quibble</a></div>
+    <div class="name">Discord</div>
+    <div class="link"><a target="_blank" href="https://discord.gg/jukapbdep5">Dat Ecosystem Discord, #quibble</a></div>
+    <div class="name">Help wanted</div>
+    <div class="link"><a target="_blank" href="https://codeberg.org/LTC-GT/Quibble/issues/12">https://codeberg.org/LTC-GT/Quibble/issues/12</a></div>
+  </div>
+</div>
+<hr>
+<div class="about-ecosystem">
+<h3 id="dat-ecosystem" tabindex="-1">Dat Ecosystem <a class="direct-link" href="#dat-ecosystem">#</a></h3>
+<p>Quibble is a project in the Dat ecosystem. Donate to support volunteers and our independent work at <a href="https://apereo.civicrm.org/civicrm/contribute/transact?id=6">Apereo CivicRM</a>.</p>
+<p>To follow us and learn more, check out:</p>
+<div class="grid">
+  <div class="name">Webpage</div>
+  <div class="link"><a target="_blank" href="https://dat-ecosystem.org/">https://dat-ecosystem.org/</a></div>
+  <div class="name">Apereo Foundation</div>
+  <div class="link"><a target="_blank" href="https://www.apereo.org/programs/software/dat-ecosystem">https://www.apereo.org/programs/software/dat-ecosystem</a></div>
+  <div class="name">Donations</div>
+  <div class="link"><a target="_blank" href="https://apereo.civicrm.org/civicrm/contribute/transact?id=6">https://apereo.civicrm.org/civicrm/contribute/transact?id=6</a></div>
+  <div class="name">Cabal p2p chat</div>
+  <div class="link"><a target="_blank" href="#">cabal://ebdbcf8cd9c704844ca47b88fe7526a3c9f865be998486ca16ae3431e019d0cc?admin=728192b47c8077d34534b20e25693edc1e7ece1ea7054e3bf1ad86434682a4f4</a></div>
+  <div class="name">Keet p2p hangout</div>
+  <div class="link"><a target="_blank" href="#">punch://jc38t9nr7fasay4nqfxwfaawywfd3y14krnsitj67ymoubiezqdy/ymfwqg59ihu9b7c1fbw147gpubta7g4kj8ximkdy1tu3689b15qbzafzzqxx4dqwcdxfon7fu68hefytnrxztx8uty15whjubs1f9661yry968du9rqeoyeyybycwxwt1wu1qa5f9uwph4h694sc6ubien6fs5js1dqy9ahr6io5hntwsr9mj3tx19higq55dhkqzoy9cpnp8h3w75bqg94hbmpcdoqgba</a></div>
+  <div class="name">Mastodon</div>
+  <div class="link"><a target="_blank" href="https://fosstodon.org/@dat_ecosystem">https://fosstodon.org/@dat_ecosystem</a></div>
+  <div class="name">Matrix</div>
+  <div class="link"><a target="_blank" href="https://app.gitter.im/#/room/#datproject_discussions:gitter.im">https://app.gitter.im/#/room/#datproject_discussions:gitter.im</a></div>
+  <div class="name">Reddit</div>
+  <div class="link"><a target="_blank" href="https://www.reddit.com/r/dat_ecosystem/">https://www.reddit.com/r/dat_ecosystem/</a></div>
+  <div class="name">Github</div>
+  <div class="link"><a target="_blank" href="https://github.com/dat-ecosystem/">https://github.com/dat-ecosystem/</a></div>
+  <div class="name">Twitter/X</div>
+  <div class="link"><a target="_blank" href="https://twitter.com/dat_ecosystem">https://twitter.com/dat_ecosystem</a></div>
+  <div class="name">Discord</div>
+  <div class="link"><a target="_blank" href="https://discord.gg/jukapbdep5">https://discord.gg/jukapbdep5</a></div>
+  <div class="name">Youtube</div>
+  <div class="link"><a target="_blank" href="https://www.youtube.com/@DatEcosystem">https://www.youtube.com/@DatEcosystem</a></div>
+  <div class="name">Bluesky</div>
+  <div class="link"><a target="_blank" href="https://bsky.app/profile/dat-ecosystem.bsky.social">https://bsky.app/profile/dat-ecosystem.bsky.social</a></div>
+  <div class="name">Nostr</div>
+  <div class="link"><a target="_blank" href="#">nprofile1qqst2s4jeu6xyu9wdwdtah2gvc63wr37lcp49txljt7tz4z58x4hwvqnvh6z8</a></div>
+</div>
+</div>
+</section>
+    </article>
+  </div>
+</main>
+<aside class="read-next outer">
+  <div class="inner">
+    <div class="read-next-feed">
+          
+      
+  <article class="post-card post ">
+    <a class="post-card-image-link" href="/introducing-peersky/">
+      <div class="post-card-image" style="background-image: url(/content/images/2026/10/peersky-banner.svg)"></div>
+    </a>
+    <div class="post-card-content">
+      <a class="post-card-content-link" href="/introducing-peersky/">
+        <header class="post-card-header">
+          <span class="post-card-tags">Announcement</span>
+          <h2 class="post-card-title">Introducing PeerSky: Let&#39;s Save the Internet, One Peer at a Time</h2>
+        </header>
+        <section class="post-card-excerpt">
+          <p>Meet PeerSky, the newest project in the Dat ecosystem: a browser that turns your phone and your computer into peers. Write notes together, chat, share music and files straight from your own device, run local AI across your devices, and keep going when the internet goes down. Let&#39;s save the internet, one peer at a time!
+</p>
+        </section>
+      </a>
+    </div>
+  </article>
+
+  <article class="post-card post ">
+    <a class="post-card-image-link" href="/from-a-peer-to-peer-data-sharing-project-in-2013-to-a-decentralised-ecosystem/">
+      <div class="post-card-image" style="background-image: url(/content/images/2026/11/dat-ecosystem-graph.png)"></div>
+    </a>
+    <div class="post-card-content">
+      <a class="post-card-content-link" href="/from-a-peer-to-peer-data-sharing-project-in-2013-to-a-decentralised-ecosystem/">
+        <header class="post-card-header">
+          <span class="post-card-tags">History</span>
+          <h2 class="post-card-title">From a Peer-to-Peer Data-Sharing Project in 2013 to a Decentralised Ecosystem</h2>
+        </header>
+        <section class="post-card-excerpt">
+          <p>From its beginnings as a peer-to-peer data-sharing project in 2013, Dat has grown into a decentralised ecosystem built around open protocols, collaboration, and user-controlled data.</p>
+        </section>
+      </a>
+    </div>
+  </article>
+
+
+    </div>
+  </div>
+</aside>
+
+
+    <footer class="bg-white ph3 ph5-ns pv5 pv6-ns bt b--black-10">
+      <div class="mw9 center">
+        <div class="mb5 lh-copy">
+          <a class="dib v-mid link dim mr3 mt1" href="https://dat-ecosystem.org" title="Dat Ecosystem homepage">
+            <img src="/content/images/2023/05/logo.png" class=" dat-icon dib br-100" alt="Dat Ecosystem">
+          </a>
+          <a class="f3 link dat-neutral dim b dib mr3 mb3" href="https://blog.dat-ecosystem.org/" title="Dat Ecosystem Blog">
+            Dat Ecosystem Blog
+          </a>
+        </div>
+        <div class="mt4">
+          <a class="f3 ba dat-neutral b--dat-neutral no-underline grow b inline-flex items-center mr3 mb3 pv3 ph4" href="https://twitter.com/dat_ecosystem" title="Follow us on Twitter">
+            <div class="dib dat-icon pr2 pt1">
+            <svg viewBox="0 0 240 240" fill="currentColor" id='daticon-hexagon-outlines' id='daticon-happy-dat'>
+    <title>happy dat</title><path d="M120 240a9 9 0 0 1-4.5-1.21l-96-55.5a9 9 0 0 1-4.5-7.79v-111a9 9 0 0 1 4.5-7.79l96-55.5a9 9 0 0 1 9 0l96 55.5a9 9 0 0 1 4.5 7.79v111a9 9 0 0 1-4.5 7.79l-96 55.5A9 9 0 0 1 120 240zm-87-69.69l87 50.3 87-50.3V69.69L120 19.4 33 69.69z"></path><path d="M120.43 166.34a70.72 70.72 0 0 1-50.33-20.86 9 9 0 0 1 12.73-12.73 53.14 53.14 0 0 0 75.2 0 9 9 0 0 1 12.73 12.73 70.72 70.72 0 0 1-50.33 20.86zm-47-58.73a9 9 0 0 1-9-9V81.39a9 9 0 0 1 18 0v17.22a9 9 0 0 1-9 9zm94 0a9 9 0 0 1-9-9V81.39a9 9 0 0 1 18 0v17.22a9 9 0 0 1-9 9z"></path>
+  </svg></div>
+            <span>Follow @dat_ecosystem</span>
+          </a>
+          <a class="f3 ba dat-neutral b--dat-neutral no-underline grow b inline-flex items-center mr3 mb3 pv3 ph4" href="https://discord.com/invite/dPEKwfrv2D" title="Join our Chat with Discord">
+              <div class="dib dat-icon pr2 pt1"><svg viewBox="0 0 240 240" fill="currentColor" id='daticon-hexagon-outlines' id='daticon-question'>
+    <title>question</title><path d="M221 56.71l-96-55.5a9 9 0 0 0-9 0l-96 55.5a9 9 0 0 0-4.5 7.79v111a9 9 0 0 0 4.5 7.79l96 55.5a9 9 0 0 0 9 0l96-55.5a9 9 0 0 0 4.5-7.79v-111a9 9 0 0 0-4.5-7.79zM117.44 188.24c-10 0-17.31-7.87-17.31-18.09 0-10.42 7.28-18.29 17.31-18.29s17.5 7.87 17.5 18.29c.01 10.23-7.47 18.09-17.5 18.09zM130.23 140h-25.37c-3.93-26 24.78-37.93 24.78-52.68 0-8.06-5.31-12.28-13.18-12.28-7.28 0-12.59 3.79-17.9 9.1L82.63 69.63c8.85-10.63 21.24-17.89 35.8-17.89 22.22 0 38.94 10.2 38.94 33.41 0 24.39-29.5 31.85-27.14 54.85z"></path>
+  </svg></div>
+              <span>
+                Curious? Join Our Chat with Discord
+              </span>
+          </a>
+          <a class="f3 ba dat-neutral b--dat-neutral no-underline grow b inline-flex items-center mb3 pv3 ph4" href="https://opencollective.com/dat" title="Donate through open Collective">
+            <div class="dib dat-icon pt1 pr2">
+              <svg viewBox="0 0 240 240" fill="currentColor" id='daticon-star-dat'>
+    <title>star-dat</title><path d="M238.34 56.07a10 10 0 0 0-8.07-6.81l-32.88-4.78-14.71-29.8a10 10 0 0 0-17.94 0L150 44.48l-32.88 4.78a10 10 0 0 0-5.54 17.06l23.79 23.19-5.62 32.75a10 10 0 0 0 14.51 10.54l29.41-15.46 29.41 15.46a10 10 0 0 0 14.51-10.54L212 89.51l23.79-23.19a10 10 0 0 0 2.55-10.25z"></path><path d="M199.91 148a9.79 9.79 0 0 0-10 9.74v11l-84.4 48.67-84.34-48.66.06-97.35 84.4-48.74 9.63 5.55a10 10 0 0 0 10-17.33l-14.64-8.43a10 10 0 0 0-10 0L6.23 57a10 10 0 0 0-5 8.65l-.06 108.84a10 10 0 0 0 5 8.67l94.33 54.39a10 10 0 0 0 10 0L204.89 183a10 10 0 0 0 5-8.65v-16.59a9.79 9.79 0 0 0-9.98-9.76z"></path>
+  </svg>                </div>
+            <span>Donate to Support Data Sovereignity</span>
+          </a>
+        </div>
+        <p class="mt4 f3 measure copy lh-copy">
+          Dat Ecosystem flourishes because of you, thank you!
+          You made it all the way to the bottom.
+          Did you count the number of hexagons?
+          <br><br>
+          Have questions? Join our chat or ask on <a href="https://twitter.com/dat_ecosystem" class="no-underline underline-hover dat-green">Twitter</a> or <a href="https://github.com/dat-ecosystem" class="no-underline underline-hover dat-green">Github</a>.
+          <br><br>
+          <a href="https://blog.dat-ecosystem.org/">Dat Ecosystem Blog</a> &copy; 2026.
+          Blogging via <a href="https://www.11ty.dev/" target="_blank">11ty</a>, hosted on <a href="https://github.com/dat-ecosystem/blog" target="_blank">Github</a>.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Current page: /quibble-peer-to-peer-chat/ -->
+  </body>
+</html>
