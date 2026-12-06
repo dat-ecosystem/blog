@@ -1,6 +1,6 @@
 ---
 slug: introducing-peersky
-date: 2026-11-25T10:00
+date: 2026-12-12T10:00
 tags:
   - Announcement
   - Project
@@ -87,7 +87,9 @@ Phones and computers on the same Wi-Fi find each other with [hyperdht-mdns](http
 
 Picture a classroom where the internet costs too much, a family far from the nearest tower, a neighbourhood after a storm takes the network down, or friends who'd simply rather their conversations stayed theirs. A browser that works between the devices people already carry can help every one of them. That's the internet PeerSky wants to help save: one where your tools, your data and your connections belong to you.
 
-And there's more on the way. The PeerSky team is working on an AI mesh, which lets your own devices share memory and compute to run AI models together, privately and even offline. Stay tuned!
+And PeerSky now has an AI mesh. Chat with AI models that run on your own devices, and join your phones and computers into one mesh so each of them can use the models on the others. A model too big for one computer is split across several. Your questions and answers stay on your devices, which talk to each other directly over encrypted connections, and on the same Wi-Fi it all works with no internet. Under the hood is [peer-llm](https://github.com/p2plabsxyz/peer-llm), an open source SDK from P2P Labs that any app can build on.
+
+<img src="/content/images/2026/12/peersky-ai-mesh.png" alt="PeerSky's AI mesh on a computer and a phone: the devices in the mesh in Settings, and AI Chat answering on each" style="width: 100%;" />
 
 PeerSky stands on years of work from across the Dat ecosystem, from Hypercore and Hyperswarm to Bare, Holesail and Agregore. If you build on Hypercore, try your app in PeerSky and come say hi on PeerChat. Let's save the internet, one peer at a time! 👋
 
@@ -122,15 +124,17 @@ PeerSky stands on years of work from across the Dat ecosystem, from Hypercore an
 ### Dat Ecosystem
 
 **Donate to support volunteers & our independent work at Dat Ecosystem
-Apereo Foundation: https://www.apereo.org/programs/software/dat-ecosystem**
+Apereo CivicRM: https://apereo.civicrm.org/civicrm/contribute/transact?id=6**
 
 Stay connected in this jungle of confusion that we call the internet. With so many changes happening, it's important to have outposts in various places.
 
 <div class="grid">
   <div class="name">Webpage</div>
   <div class="link"><a target="_blank" href="https://dat-ecosystem.org/">https://dat-ecosystem.org/</a></div>
-  <div class="name">Donate</div>
+  <div class="name">Apereo Foundation</div>
   <div class="link"><a target="_blank" href="https://www.apereo.org/programs/software/dat-ecosystem">https://www.apereo.org/programs/software/dat-ecosystem</a></div>
+  <div class="name">Donations</div>
+  <div class="link"><a target="_blank" href="https://apereo.civicrm.org/civicrm/contribute/transact?id=6">https://apereo.civicrm.org/civicrm/contribute/transact?id=6</a></div>
   <div class="name">Cabal p2p chat</div>
   <div class="link"><a target="_blank" href="#">cabal://ebdbcf8cd9c704844ca47b88fe7526a3c9f865be998486ca16ae3431e019d0cc?admin=728192b47c8077d34534b20e25693edc1e7ece1ea7054e3bf1ad86434682a4f4</a></div>
   <div class="name">Keet p2p hangout</div>
@@ -138,7 +142,7 @@ Stay connected in this jungle of confusion that we call the internet. With so ma
   <div class="name">Mastodon</div>
   <div class="link"><a target="_blank" href="https://fosstodon.org/@dat_ecosystem">https://fosstodon.org/@dat_ecosystem</a></div>
   <div class="name">Matrix</div>
-  <div class="link"><a target="_blank" href="https://matrix.to/#/#datproject_discussions:gitter.im">https://matrix.to/#/#datproject_discussions:gitter.im</a></div>
+  <div class="link"><a target="_blank" href="https://app.gitter.im/#/room/#datproject_discussions:gitter.im">https://app.gitter.im/#/room/#datproject_discussions:gitter.im</a></div>
   <div class="name">Reddit</div>
   <div class="link"><a target="_blank" href="https://www.reddit.com/r/dat_ecosystem/">https://www.reddit.com/r/dat_ecosystem/</a></div>
   <div class="name">Github</div>

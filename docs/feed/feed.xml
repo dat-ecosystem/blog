@@ -5,7 +5,7 @@
 	
 	<link href="https://blog.dat-ecosystem.org/feed/feed.xml" rel="self"/>
 	<link href="https://blog.dat-ecosystem.org/"/>
-	<updated>2026-11-25T10:00:00Z</updated>
+	<updated>2026-12-12T10:00:00Z</updated>
 	<id>https://blog.dat-ecosystem.org/</id>
 	<author>
 		<name>Dat Consortium</name>
@@ -15,7 +15,7 @@
 	<entry>
 		<title>Introducing PeerSky: Let&#39;s Save the Internet, One Peer at a Time</title>
 		<link href="https://blog.dat-ecosystem.org/introducing-peersky/"/>
-		<updated>2026-11-25T10:00:00Z</updated>
+		<updated>2026-12-12T10:00:00Z</updated>
 		<id>https://blog.dat-ecosystem.org/introducing-peersky/</id>
 		<content type="html">&lt;div&gt;
 &lt;p&gt;Greetings, fellow peers! We&#39;ve added a new project to the Dat ecosystem, and this one fits in your pocket. &lt;strong&gt;Let&#39;s welcome PeerSky!&lt;/strong&gt; It&#39;s a browser for your computer and your phone that opens the web and &lt;code&gt;hyper://&lt;/code&gt; sites alike, built on Hypercore by P2P Labs. Every device running it is a peer: what you make stays on your own devices and goes straight to the people you choose, with no server in the middle.&lt;/p&gt;
@@ -67,7 +67,8 @@
 &lt;img src=&quot;https://blog.dat-ecosystem.org/content/images/2026/10/peersky-offline.jpg&quot; alt=&quot;The Offline page in PeerSky on a phone, listing the PeerSky devices it found on the same network&quot; style=&quot;width: 100%;&quot; /&gt;
 &lt;h2 id=&quot;why-it-matters&quot; tabindex=&quot;-1&quot;&gt;Why it matters &lt;a class=&quot;direct-link&quot; href=&quot;https://blog.dat-ecosystem.org/introducing-peersky/#why-it-matters&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;Picture a classroom where the internet costs too much, a family far from the nearest tower, a neighbourhood after a storm takes the network down, or friends who&#39;d simply rather their conversations stayed theirs. A browser that works between the devices people already carry can help every one of them. That&#39;s the internet PeerSky wants to help save: one where your tools, your data and your connections belong to you.&lt;/p&gt;
-&lt;p&gt;And there&#39;s more on the way. The PeerSky team is working on an AI mesh, which lets your own devices share memory and compute to run AI models together, privately and even offline. Stay tuned!&lt;/p&gt;
+&lt;p&gt;And PeerSky now has an AI mesh. Chat with AI models that run on your own devices, and join your phones and computers into one mesh so each of them can use the models on the others. A model too big for one computer is split across several. Your questions and answers stay on your devices, which talk to each other directly over encrypted connections, and on the same Wi-Fi it all works with no internet. Under the hood is &lt;a href=&quot;https://github.com/p2plabsxyz/peer-llm&quot;&gt;peer-llm&lt;/a&gt;, an open source SDK from P2P Labs that any app can build on.&lt;/p&gt;
+&lt;img src=&quot;https://blog.dat-ecosystem.org/content/images/2026/12/peersky-ai-mesh.png&quot; alt=&quot;PeerSky&#39;s AI mesh on a computer and a phone: the devices in the mesh in Settings, and AI Chat answering on each&quot; style=&quot;width: 100%;&quot; /&gt;
 &lt;p&gt;PeerSky stands on years of work from across the Dat ecosystem, from Hypercore and Hyperswarm to Bare, Holesail and Agregore. If you build on Hypercore, try your app in PeerSky and come say hi on PeerChat. Let&#39;s save the internet, one peer at a time! 👋&lt;/p&gt;
 &lt;h2 id=&quot;peersky-links&quot; tabindex=&quot;-1&quot;&gt;PeerSky Links &lt;a class=&quot;direct-link&quot; href=&quot;https://blog.dat-ecosystem.org/introducing-peersky/#peersky-links&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
 &lt;div style=&quot;display: flex;&quot;&gt;
@@ -95,13 +96,15 @@
 &lt;div class=&quot;about-ecosystem&quot;&gt;
 &lt;h3 id=&quot;dat-ecosystem&quot; tabindex=&quot;-1&quot;&gt;Dat Ecosystem &lt;a class=&quot;direct-link&quot; href=&quot;https://blog.dat-ecosystem.org/introducing-peersky/#dat-ecosystem&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;Donate to support volunteers &amp;amp; our independent work at Dat Ecosystem&lt;br /&gt;
-Apereo Foundation: &lt;a href=&quot;https://www.apereo.org/programs/software/dat-ecosystem&quot;&gt;https://www.apereo.org/programs/software/dat-ecosystem&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+Apereo CivicRM: &lt;a href=&quot;https://apereo.civicrm.org/civicrm/contribute/transact?id=6&quot;&gt;https://apereo.civicrm.org/civicrm/contribute/transact?id=6&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Stay connected in this jungle of confusion that we call the internet. With so many changes happening, it&#39;s important to have outposts in various places.&lt;/p&gt;
 &lt;div class=&quot;grid&quot;&gt;
   &lt;div class=&quot;name&quot;&gt;Webpage&lt;/div&gt;
   &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://dat-ecosystem.org/&quot;&gt;https://dat-ecosystem.org/&lt;/a&gt;&lt;/div&gt;
-  &lt;div class=&quot;name&quot;&gt;Donate&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Apereo Foundation&lt;/div&gt;
   &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://www.apereo.org/programs/software/dat-ecosystem&quot;&gt;https://www.apereo.org/programs/software/dat-ecosystem&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;name&quot;&gt;Donations&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://apereo.civicrm.org/civicrm/contribute/transact?id=6&quot;&gt;https://apereo.civicrm.org/civicrm/contribute/transact?id=6&lt;/a&gt;&lt;/div&gt;
   &lt;div class=&quot;name&quot;&gt;Cabal p2p chat&lt;/div&gt;
   &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://blog.dat-ecosystem.org/introducing-peersky/#&quot;&gt;cabal://ebdbcf8cd9c704844ca47b88fe7526a3c9f865be998486ca16ae3431e019d0cc?admin=728192b47c8077d34534b20e25693edc1e7ece1ea7054e3bf1ad86434682a4f4&lt;/a&gt;&lt;/div&gt;
   &lt;div class=&quot;name&quot;&gt;Keet p2p hangout&lt;/div&gt;
@@ -109,7 +112,7 @@ Apereo Foundation: &lt;a href=&quot;https://www.apereo.org/programs/software/dat
   &lt;div class=&quot;name&quot;&gt;Mastodon&lt;/div&gt;
   &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://fosstodon.org/@dat_ecosystem&quot;&gt;https://fosstodon.org/@dat_ecosystem&lt;/a&gt;&lt;/div&gt;
   &lt;div class=&quot;name&quot;&gt;Matrix&lt;/div&gt;
-  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://matrix.to/#/#datproject_discussions:gitter.im&quot;&gt;https://matrix.to/#/#datproject_discussions:gitter.im&lt;/a&gt;&lt;/div&gt;
+  &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://app.gitter.im/#/room/#datproject_discussions:gitter.im&quot;&gt;https://app.gitter.im/#/room/#datproject_discussions:gitter.im&lt;/a&gt;&lt;/div&gt;
   &lt;div class=&quot;name&quot;&gt;Reddit&lt;/div&gt;
   &lt;div class=&quot;link&quot;&gt;&lt;a target=&quot;_blank&quot; href=&quot;https://www.reddit.com/r/dat_ecosystem/&quot;&gt;https://www.reddit.com/r/dat_ecosystem/&lt;/a&gt;&lt;/div&gt;
   &lt;div class=&quot;name&quot;&gt;Github&lt;/div&gt;
